@@ -1,0 +1,65 @@
+html {
+  font-size: 16px;
+}
+
+
+.title {
+  font-size: 1.5rem; 
+  margin: 12px;
+}
+
+
+.container-em {
+  font-size: 1.25em; 
+  width: 300px;
+  padding: 8px;
+  background: #f5f5f5;
+  margin: 10px;
+}
+.em-text {
+  margin: 0;
+}
+
+
+.percent-box {
+  width: 80%; 
+  padding: 8px;
+  margin: 10px;
+  background: #e0f7fa;
+}
+
+
+.fixed-px {
+  width: 200px;   
+  height: 80px;   
+  line-height: 80px;
+  text-align: center;
+  margin: 10px;
+  background: #c8e6c9;
+}
+
+
+
+
+.hex-box {
+  background: #ffcc00; 
+  color: #003366;      
+  padding: 8px;
+  margin: 8px;
+}
+
+
+.rgb-box {
+  background: rgb(100,150,200); 
+  color: rgb(255,255,255);     
+  padding: 8px;
+  margin: 8px;
+}
+
+
+.rgba-box {
+  background: rgba(255,0,0,0.35); 
+  color: rgba(0,0,0,0.85);        
+  padding: 8px;
+  margin: 8px 8px 20px 8px;
+}
